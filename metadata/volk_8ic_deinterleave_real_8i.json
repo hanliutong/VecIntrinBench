@@ -1,0 +1,45 @@
+{
+  "casename": "volk_8ic_deinterleave_real_8i",
+  "source_repo": "volk",
+  "tail": "scalar",
+  "neon_loc": 23,
+  "neon_intrinsic_count": 4,
+  "neon_intrinsic_list": [
+    "vld2q_s8",
+    "vst1q_s8"
+  ],
+  "neon_intrinsic_unique": [],
+  "neon_flow": {
+    "cyclomatic_complexity": 3,
+    "loop_nesting_depth": 1,
+    "critical_path_length": 0,
+    "max_live_intrinsic_values": 0,
+    "parallel_groups": 0
+  },
+  "neon_lang_feature": {
+    "uses_macro_concat_intrinsic": false,
+    "uses_sub_function_calls": false,
+    "uses_templates": false
+  },
+  "rvv_loc": 12,
+  "rvv_intrinsic_count": 4,
+  "rvv_intrinsic_list": [
+    "__riscv_vle16_v_u16m8",
+    "__riscv_vnsrl",
+    "__riscv_vse8",
+    "__riscv_vsetvl_e16m8"
+  ],
+  "rvv_intrinsic_unique": [],
+  "rvv_flow": {
+    "cyclomatic_complexity": 2,
+    "loop_nesting_depth": 1,
+    "critical_path_length": 3,
+    "max_live_intrinsic_values": 1,
+    "parallel_groups": 2
+  },
+  "rvv_lang_feature": {
+    "uses_macro_concat_intrinsic": false,
+    "uses_sub_function_calls": false,
+    "uses_templates": false
+  }
+}

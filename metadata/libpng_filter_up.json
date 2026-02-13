@@ -1,0 +1,46 @@
+{
+  "casename": "libpng_filter_up",
+  "source_repo": "libpng",
+  "tail": "none",
+  "neon_loc": 16,
+  "neon_intrinsic_count": 4,
+  "neon_intrinsic_list": [
+    "vaddq_u8",
+    "vld1q_u8",
+    "vst1q_u8"
+  ],
+  "neon_intrinsic_unique": [],
+  "neon_flow": {
+    "cyclomatic_complexity": 2,
+    "loop_nesting_depth": 1,
+    "critical_path_length": 1,
+    "max_live_intrinsic_values": 1,
+    "parallel_groups": 1
+  },
+  "neon_lang_feature": {
+    "uses_macro_concat_intrinsic": false,
+    "uses_sub_function_calls": false,
+    "uses_templates": false
+  },
+  "rvv_loc": 16,
+  "rvv_intrinsic_count": 5,
+  "rvv_intrinsic_list": [
+    "__riscv_vadd_vv_u8m8",
+    "__riscv_vle8_v_u8m8",
+    "__riscv_vse8_v_u8m8",
+    "__riscv_vsetvl_e8m8"
+  ],
+  "rvv_intrinsic_unique": [],
+  "rvv_flow": {
+    "cyclomatic_complexity": 2,
+    "loop_nesting_depth": 1,
+    "critical_path_length": 3,
+    "max_live_intrinsic_values": 3,
+    "parallel_groups": 1
+  },
+  "rvv_lang_feature": {
+    "uses_macro_concat_intrinsic": false,
+    "uses_sub_function_calls": false,
+    "uses_templates": false
+  }
+}

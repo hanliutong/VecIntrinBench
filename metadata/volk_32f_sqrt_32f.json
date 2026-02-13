@@ -1,0 +1,46 @@
+{
+  "casename": "volk_32f_sqrt_32f",
+  "source_repo": "volk",
+  "tail": "scalar",
+  "neon_loc": 20,
+  "neon_intrinsic_count": 3,
+  "neon_intrinsic_list": [
+    "vld1q_f32",
+    "vsqrtq_f32",
+    "vst1q_f32"
+  ],
+  "neon_intrinsic_unique": [],
+  "neon_flow": {
+    "cyclomatic_complexity": 3,
+    "loop_nesting_depth": 1,
+    "critical_path_length": 1,
+    "max_live_intrinsic_values": 1,
+    "parallel_groups": 1
+  },
+  "neon_lang_feature": {
+    "uses_macro_concat_intrinsic": false,
+    "uses_sub_function_calls": false,
+    "uses_templates": false
+  },
+  "rvv_loc": 9,
+  "rvv_intrinsic_count": 4,
+  "rvv_intrinsic_list": [
+    "__riscv_vfsqrt",
+    "__riscv_vle32_v_f32m8",
+    "__riscv_vse32",
+    "__riscv_vsetvl_e32m8"
+  ],
+  "rvv_intrinsic_unique": [],
+  "rvv_flow": {
+    "cyclomatic_complexity": 2,
+    "loop_nesting_depth": 1,
+    "critical_path_length": 3,
+    "max_live_intrinsic_values": 1,
+    "parallel_groups": 2
+  },
+  "rvv_lang_feature": {
+    "uses_macro_concat_intrinsic": false,
+    "uses_sub_function_calls": false,
+    "uses_templates": false
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "casename": "libpng_filter_avg4",
+  "source_repo": "libpng",
+  "tail": "none",
+  "neon_loc": 37,
+  "neon_intrinsic_count": 12,
+  "neon_intrinsic_list": [
+    "vadd_u8",
+    "vdup_n_u8",
+    "vhadd_u8",
+    "vld4_u32",
+    "vst4_lane_u32"
+  ],
+  "neon_intrinsic_unique": [
+    "vhadd_u8"
+  ],
+  "neon_flow": {
+    "cyclomatic_complexity": 2,
+    "loop_nesting_depth": 1,
+    "critical_path_length": 9,
+    "max_live_intrinsic_values": 2,
+    "parallel_groups": 1
+  },
+  "neon_lang_feature": {
+    "uses_macro_concat_intrinsic": false,
+    "uses_sub_function_calls": false,
+    "uses_templates": false
+  },
+  "rvv_loc": 34,
+  "rvv_intrinsic_count": 11,
+  "rvv_intrinsic_list": [
+    "__riscv_vaaddu_vv_u8m1",
+    "__riscv_vadd_vv_u8m1",
+    "__riscv_vle8_v_u8m1",
+    "__riscv_vse8_v_u8m1",
+    "__riscv_vsetvl_e8m1",
+    "__riscv_vsrl_vx_u8m1"
+  ],
+  "rvv_intrinsic_unique": [
+    "__riscv_vaaddu_vv_u8m1"
+  ],
+  "rvv_flow": {
+    "cyclomatic_complexity": 2,
+    "loop_nesting_depth": 1,
+    "critical_path_length": 6,
+    "max_live_intrinsic_values": 4,
+    "parallel_groups": 1
+  },
+  "rvv_lang_feature": {
+    "uses_macro_concat_intrinsic": false,
+    "uses_sub_function_calls": false,
+    "uses_templates": false
+  }
+}

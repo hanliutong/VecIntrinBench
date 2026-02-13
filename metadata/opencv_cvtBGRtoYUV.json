@@ -1,0 +1,85 @@
+{
+  "casename": "opencv_cvtBGRtoYUV",
+  "source_repo": "opencv",
+  "tail": "scalar",
+  "neon_loc": 105,
+  "neon_intrinsic_count": 86,
+  "neon_intrinsic_list": [
+    "vaddq_s16",
+    "vcombine_s16",
+    "vdup_n_s16",
+    "vget_high_s16",
+    "vget_low_s16",
+    "vld3_u8",
+    "vld4_u8",
+    "vmlal_s16",
+    "vmlsl_s16",
+    "vmovl_u8",
+    "vmovq_n_s16",
+    "vmull_s16",
+    "vqmovn_u16",
+    "vqmovun_s16",
+    "vreinterpretq_s16_u16",
+    "vreinterpretq_u16_s16",
+    "vrshrn_n_s32",
+    "vshll_n_s16",
+    "vst3_u8"
+  ],
+  "neon_intrinsic_unique": [
+    "vmlsl_s16",
+    "vmovl_u8",
+    "vshll_n_s16"
+  ],
+  "neon_flow": {
+    "cyclomatic_complexity": 6,
+    "loop_nesting_depth": 2,
+    "critical_path_length": 3,
+    "max_live_intrinsic_values": 12,
+    "parallel_groups": 38
+  },
+  "neon_lang_feature": {
+    "uses_macro_concat_intrinsic": false,
+    "uses_sub_function_calls": false,
+    "uses_templates": true
+  },
+  "rvv_loc": 61,
+  "rvv_intrinsic_count": 41,
+  "rvv_intrinsic_list": [
+    "__riscv_vget_v_u8m1x3_u8m1",
+    "__riscv_vget_v_u8m1x4_u8m1",
+    "__riscv_vlseg3e8_v_u8m1x3",
+    "__riscv_vlseg4e8_v_u8m1x4",
+    "__riscv_vmadd",
+    "__riscv_vmax",
+    "__riscv_vmul",
+    "__riscv_vmv_v_x_i32m4",
+    "__riscv_vnclipu",
+    "__riscv_vreinterpret_v_i32m4_u32m4",
+    "__riscv_vreinterpret_v_u32m4_i32m4",
+    "__riscv_vset_v_u8m1_u8m1x3",
+    "__riscv_vsetvl_e8m1",
+    "__riscv_vsra",
+    "__riscv_vsseg3e8",
+    "__riscv_vsub",
+    "__riscv_vzext_vf4"
+  ],
+  "rvv_intrinsic_unique": [
+    "__riscv_vlseg3e8_v_u8m1x3",
+    "__riscv_vlseg4e8_v_u8m1x4",
+    "__riscv_vmadd",
+    "__riscv_vsseg3e8",
+    "__riscv_vzext_vf4"
+  ],
+  "rvv_flow": {
+    "cyclomatic_complexity": 4,
+    "loop_nesting_depth": 2,
+    "critical_path_length": 7,
+    "max_live_intrinsic_values": 5,
+    "parallel_groups": 22
+  },
+  "rvv_lang_feature": {
+    "uses_macro_concat_intrinsic": false,
+    "uses_sub_function_calls": false,
+    "uses_templates": true
+  }
+}

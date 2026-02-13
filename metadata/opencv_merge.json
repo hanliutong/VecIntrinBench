@@ -1,0 +1,68 @@
+{
+  "casename": "opencv_merge",
+  "source_repo": "opencv",
+  "tail": "unroll",
+  "neon_loc": 86,
+  "neon_intrinsic_count": 24,
+  "neon_intrinsic_list": [
+    "vld1_u8",
+    "vld1q_u8",
+    "vst2_u8",
+    "vst2q_u8",
+    "vst3_u8",
+    "vst3q_u8",
+    "vst4_u8",
+    "vst4q_u8"
+  ],
+  "neon_intrinsic_unique": [],
+  "neon_flow": {
+    "cyclomatic_complexity": 15,
+    "loop_nesting_depth": 2,
+    "critical_path_length": 0,
+    "max_live_intrinsic_values": 0,
+    "parallel_groups": 0
+  },
+  "neon_lang_feature": {
+    "uses_macro_concat_intrinsic": false,
+    "uses_sub_function_calls": false,
+    "uses_templates": false
+  },
+  "rvv_loc": 83,
+  "rvv_intrinsic_count": 31,
+  "rvv_intrinsic_list": [
+    "__riscv_vcreate_v_u8m2x3",
+    "__riscv_vcreate_v_u8m2x4",
+    "__riscv_vcreate_v_u8m4x2",
+    "__riscv_vle8_v_u8m2",
+    "__riscv_vle8_v_u8m4",
+    "__riscv_vle8_v_u8m8",
+    "__riscv_vse8_v_u8m8",
+    "__riscv_vsetvl_e8m2",
+    "__riscv_vsetvl_e8m4",
+    "__riscv_vsetvl_e8m8",
+    "__riscv_vsse8_v_u8m2",
+    "__riscv_vsseg2e8_v_u8m4x2",
+    "__riscv_vsseg3e8_v_u8m2x3",
+    "__riscv_vsseg4e8_v_u8m2x4",
+    "__riscv_vssseg4e8_v_u8m2x4"
+  ],
+  "rvv_intrinsic_unique": [
+    "__riscv_vsse8_v_u8m2",
+    "__riscv_vsseg2e8_v_u8m4x2",
+    "__riscv_vsseg3e8_v_u8m2x3",
+    "__riscv_vsseg4e8_v_u8m2x4",
+    "__riscv_vssseg4e8_v_u8m2x4"
+  ],
+  "rvv_flow": {
+    "cyclomatic_complexity": 13,
+    "loop_nesting_depth": 2,
+    "critical_path_length": 2,
+    "max_live_intrinsic_values": 1,
+    "parallel_groups": 11
+  },
+  "rvv_lang_feature": {
+    "uses_macro_concat_intrinsic": false,
+    "uses_sub_function_calls": false,
+    "uses_templates": false
+  }
+}

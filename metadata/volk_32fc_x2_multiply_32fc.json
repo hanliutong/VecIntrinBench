@@ -1,0 +1,55 @@
+{
+  "casename": "volk_32fc_x2_multiply_32fc",
+  "source_repo": "volk",
+  "tail": "unroll",
+  "neon_loc": 55,
+  "neon_intrinsic_count": 21,
+  "neon_intrinsic_list": [
+    "vfmaq_f32",
+    "vfmsq_f32",
+    "vld2q_f32",
+    "vmulq_f32",
+    "vst2q_f32"
+  ],
+  "neon_intrinsic_unique": [],
+  "neon_flow": {
+    "cyclomatic_complexity": 4,
+    "loop_nesting_depth": 1,
+    "critical_path_length": 2,
+    "max_live_intrinsic_values": 1,
+    "parallel_groups": 12
+  },
+  "neon_lang_feature": {
+    "uses_macro_concat_intrinsic": false,
+    "uses_sub_function_calls": false,
+    "uses_templates": true
+  },
+  "rvv_loc": 22,
+  "rvv_intrinsic_count": 13,
+  "rvv_intrinsic_list": [
+    "__riscv_vcreate_v_f32m4x2",
+    "__riscv_vfmacc",
+    "__riscv_vfmul",
+    "__riscv_vfnmsac",
+    "__riscv_vget_f32m4",
+    "__riscv_vlseg2e32_v_f32m4x2",
+    "__riscv_vsetvl_e32m4",
+    "__riscv_vsseg2e32_v_f32m4x2"
+  ],
+  "rvv_intrinsic_unique": [
+    "__riscv_vlseg2e32_v_f32m4x2",
+    "__riscv_vsseg2e32_v_f32m4x2"
+  ],
+  "rvv_flow": {
+    "cyclomatic_complexity": 2,
+    "loop_nesting_depth": 1,
+    "critical_path_length": 5,
+    "max_live_intrinsic_values": 6,
+    "parallel_groups": 4
+  },
+  "rvv_lang_feature": {
+    "uses_macro_concat_intrinsic": false,
+    "uses_sub_function_calls": false,
+    "uses_templates": true
+  }
+}

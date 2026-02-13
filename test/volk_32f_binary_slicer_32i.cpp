@@ -1,0 +1,60 @@
+#include <gtest/gtest.h>
+#include <vector>
+#include <cstdlib>
+
+extern void volk_32f_binary_slicer_32i(int* cVector, const float* aVector, unsigned int num_points);
+
+TEST(Volk32fBinarySlicer32i, Size1) {
+    std::vector<float> input(1);
+    std::vector<int> result(1);
+    
+    input[0] = 1.0f;
+    
+    volk_32f_binary_slicer_32i(result.data(), input.data(), 1);
+    
+    EXPECT_EQ(result[0], 1);
+}
+
+TEST(Volk32fBinarySlicer32i, Size7) {
+    std::vector<float> input = {1.0f, -0.5f, 0.0f, -1.0f, 2.0f, -3.0f, 0.5f};
+    std::vector<int> result(7);
+    std::vector<int> expected = {1, 0, 1, 0, 1, 0, 1};
+    
+    volk_32f_binary_slicer_32i(result.data(), input.data(), 7);
+    
+    for (int i = 0; i < 7; i++) {
+        EXPECT_EQ(result[i], expected[i]);
+    }
+}
+
+TEST(Volk32fBinarySlicer32i, Size64) {
+    std::vector<float> input(64);
+    std::vector<int> result(64);
+    
+    for (int i = 0; i < 64; i++) {
+        input[i] = static_cast<float>(i % 10) - 5.0f;
+    }
+    
+    volk_32f_binary_slicer_32i(result.data(), input.data(), 64);
+    
+    for (int i = 0; i < 64; i++) {
+        int expected = (input[i] >= 0.0f) ? 1 : 0;
+        EXPECT_EQ(result[i], expected);
+    }
+}
+
+TEST(Volk32fBinarySlicer32i, Size1000) {
+    std::vector<float> input(1000);
+    std::vector<int> result(1000);
+    
+    for (int i = 0; i < 1000; i++) {
+        input[i] = static_cast<float>(i % 100) - 50.0f;
+    }
+    
+    volk_32f_binary_slicer_32i(result.data(), input.data(), 1000);
+    
+    for (int i = 0; i < 1000; i++) {
+        int expected = (input[i] >= 0.0f) ? 1 : 0;
+        EXPECT_EQ(result[i], expected);
+    }
+}

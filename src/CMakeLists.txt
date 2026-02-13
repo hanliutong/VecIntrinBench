@@ -43,10 +43,12 @@ file(GLOB ALL_SRC_FILES "${SRC_DIR}/*.cpp")
 
 # Filter source files based on BUILD_CASES if specified
 if(BUILD_CASES)
+    # Convert comma-separated string to CMake list
+    string(REPLACE "," ";" BUILD_CASES_LIST "${BUILD_CASES}")
     set(SRC_FILES_FOUND "")
     foreach(src_file IN LISTS ALL_SRC_FILES)
         get_filename_component(src_basename ${src_file} NAME_WE)
-        if(${src_basename} IN_LIST BUILD_CASES)
+        if(${src_basename} IN_LIST BUILD_CASES_LIST)
             list(APPEND SRC_FILES_FOUND ${src_file})
         endif()
     endforeach()

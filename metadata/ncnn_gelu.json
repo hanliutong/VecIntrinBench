@@ -1,0 +1,66 @@
+{
+  "casename": "ncnn_gelu",
+  "source_repo": "ncnn",
+  "tail": "scalar",
+  "neon_loc": 69,
+  "neon_intrinsic_count": 55,
+  "neon_intrinsic_list": [
+    "vabsq_f32",
+    "vaddq_f32",
+    "vbslq_u32",
+    "vcgeq_f32",
+    "vdivq_f32",
+    "vdupq_n_f32",
+    "vdupq_n_u32",
+    "vld1q_f32",
+    "vmlaq_f32",
+    "vmulq_f32",
+    "vreinterpretq_f32_u32",
+    "vreinterpretq_u32_f32",
+    "vst1q_f32"
+  ],
+  "neon_intrinsic_unique": [
+    "vmlaq_f32"
+  ],
+  "neon_flow": {
+    "cyclomatic_complexity": 7,
+    "loop_nesting_depth": 2,
+    "critical_path_length": 5,
+    "max_live_intrinsic_values": 5,
+    "parallel_groups": 5
+  },
+  "neon_lang_feature": {
+    "uses_macro_concat_intrinsic": false,
+    "uses_sub_function_calls": true,
+    "uses_templates": false
+  },
+  "rvv_loc": 53,
+  "rvv_intrinsic_count": 17,
+  "rvv_intrinsic_list": [
+    "__riscv_vfadd_vf_f32m4",
+    "__riscv_vfadd_vv_f32m4",
+    "__riscv_vfmul_vf_f32m4",
+    "__riscv_vfmul_vf_f32m8",
+    "__riscv_vfmul_vv_f32m4",
+    "__riscv_vfmul_vv_f32m8",
+    "__riscv_vle32_v_f32m4",
+    "__riscv_vle32_v_f32m8",
+    "__riscv_vse32_v_f32m4",
+    "__riscv_vse32_v_f32m8",
+    "__riscv_vsetvl_e32m4",
+    "__riscv_vsetvl_e32m8"
+  ],
+  "rvv_intrinsic_unique": [],
+  "rvv_flow": {
+    "cyclomatic_complexity": 6,
+    "loop_nesting_depth": 2,
+    "critical_path_length": 4,
+    "max_live_intrinsic_values": 3,
+    "parallel_groups": 6
+  },
+  "rvv_lang_feature": {
+    "uses_macro_concat_intrinsic": false,
+    "uses_sub_function_calls": false,
+    "uses_templates": false
+  }
+}

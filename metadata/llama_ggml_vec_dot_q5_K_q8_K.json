@@ -1,0 +1,88 @@
+{
+  "casename": "llama_ggml_vec_dot_q5_K_q8_K",
+  "source_repo": "llama",
+  "tail": "scalar",
+  "neon_loc": 116,
+  "neon_intrinsic_count": 58,
+  "neon_intrinsic_list": [
+    "vaddq_s32",
+    "vaddvq_s32",
+    "vandq_u8",
+    "vdupq_n_s32",
+    "vdupq_n_u8",
+    "vget_high_s16",
+    "vget_high_s8",
+    "vget_low_s16",
+    "vget_low_s8",
+    "vld1_u8",
+    "vld1q_s16",
+    "vld1q_s8",
+    "vld1q_u8",
+    "vmovl_u8",
+    "vmull_s16",
+    "vmull_s8",
+    "vorrq_u8",
+    "vpaddlq_s16",
+    "vpaddq_s16",
+    "vreinterpretq_s16_u16",
+    "vreinterpretq_s8_u8",
+    "vshlq_n_u8",
+    "vshrq_n_u8"
+  ],
+  "neon_intrinsic_unique": [
+    "vmovl_u8",
+    "vpaddlq_s16",
+    "vpaddq_s16"
+  ],
+  "neon_flow": {
+    "cyclomatic_complexity": 5,
+    "loop_nesting_depth": 2,
+    "critical_path_length": 3,
+    "max_live_intrinsic_values": 7,
+    "parallel_groups": 5
+  },
+  "neon_lang_feature": {
+    "uses_macro_concat_intrinsic": false,
+    "uses_sub_function_calls": true,
+    "uses_templates": false
+  },
+  "rvv_loc": 107,
+  "rvv_intrinsic_count": 32,
+  "rvv_intrinsic_list": [
+    "__riscv_vadd_vv_i16m1",
+    "__riscv_vadd_vx_i8m2_mu",
+    "__riscv_vand_vx_u8m2",
+    "__riscv_vle8_v_i8m2",
+    "__riscv_vle8_v_u8m2",
+    "__riscv_vle8_v_u8mf2",
+    "__riscv_vlse16_v_i16m1",
+    "__riscv_vmsne_vx_u8m2_b4",
+    "__riscv_vmv_v_x_i32m1",
+    "__riscv_vmv_x_s_i32m1_i32",
+    "__riscv_vredsum_vs_i32m2_i32m1",
+    "__riscv_vredsum_vs_i32m8_i32m1",
+    "__riscv_vreinterpret_v_u16m1_i16m1",
+    "__riscv_vreinterpret_v_u8m2_i8m2",
+    "__riscv_vsrl_vx_u8m2",
+    "__riscv_vwmul_vv_i16m4",
+    "__riscv_vwmul_vv_i32m2",
+    "__riscv_vwmul_vx_i32m8",
+    "__riscv_vzext_vf2_u16m1"
+  ],
+  "rvv_intrinsic_unique": [
+    "__riscv_vlse16_v_i16m1",
+    "__riscv_vzext_vf2_u16m1"
+  ],
+  "rvv_flow": {
+    "cyclomatic_complexity": 5,
+    "loop_nesting_depth": 2,
+    "critical_path_length": 9,
+    "max_live_intrinsic_values": 8,
+    "parallel_groups": 6
+  },
+  "rvv_lang_feature": {
+    "uses_macro_concat_intrinsic": false,
+    "uses_sub_function_calls": true,
+    "uses_templates": false
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "casename": "zlib_adler32",
+  "source_repo": "zlib",
+  "tail": "scalar",
+  "neon_loc": 189,
+  "neon_intrinsic_count": 88,
+  "neon_intrinsic_list": [
+    "vaddq_u32",
+    "vaddw_high_u8",
+    "vaddw_u8",
+    "vdupq_n_u16",
+    "vdupq_n_u32",
+    "vget_high_u32",
+    "vget_lane_u32",
+    "vget_low_u16",
+    "vget_low_u32",
+    "vget_low_u8",
+    "vld1q_u16_x4",
+    "vld1q_u8",
+    "vld1q_u8_x4",
+    "vmlal_high_u16",
+    "vmlal_u16",
+    "vpadalq_u16",
+    "vpadalq_u8",
+    "vpadd_u32",
+    "vpaddlq_u8",
+    "vsetq_lane_u32",
+    "vshlq_n_u32"
+  ],
+  "neon_intrinsic_unique": [
+    "vpadalq_u16",
+    "vpadalq_u8",
+    "vpadd_u32",
+    "vpaddlq_u8"
+  ],
+  "neon_flow": {
+    "cyclomatic_complexity": 13,
+    "loop_nesting_depth": 1,
+    "critical_path_length": 10,
+    "max_live_intrinsic_values": 17,
+    "parallel_groups": 17
+  },
+  "neon_lang_feature": {
+    "uses_macro_concat_intrinsic": false,
+    "uses_sub_function_calls": true,
+    "uses_templates": false
+  },
+  "rvv_loc": 96,
+  "rvv_intrinsic_count": 29,
+  "rvv_intrinsic_list": [
+    "__riscv_vadd_vv_u32m4",
+    "__riscv_vid_v_u32m4",
+    "__riscv_vle8_v_u8m1",
+    "__riscv_vmacc_vx_u32m4",
+    "__riscv_vmul_vv_u32m4",
+    "__riscv_vmul_vx_u32m4",
+    "__riscv_vmv_s_x_u32m1",
+    "__riscv_vmv_v_x_u16m2",
+    "__riscv_vmv_v_x_u32m4",
+    "__riscv_vmv_x_s_u32m1_u32",
+    "__riscv_vredsum_vs_u32m4_u32m1",
+    "__riscv_vremu_vx_u32m4",
+    "__riscv_vrsub_vx_u32m4",
+    "__riscv_vsetvlmax_e8m1",
+    "__riscv_vwaddu_wv_u16m2",
+    "__riscv_vwaddu_wv_u32m4"
+  ],
+  "rvv_intrinsic_unique": [
+    "__riscv_vid_v_u32m4",
+    "__riscv_vremu_vx_u32m4",
+    "__riscv_vrsub_vx_u32m4"
+  ],
+  "rvv_flow": {
+    "cyclomatic_complexity": 11,
+    "loop_nesting_depth": 2,
+    "critical_path_length": 9,
+    "max_live_intrinsic_values": 5,
+    "parallel_groups": 2
+  },
+  "rvv_lang_feature": {
+    "uses_macro_concat_intrinsic": false,
+    "uses_sub_function_calls": true,
+    "uses_templates": false
+  }
+}

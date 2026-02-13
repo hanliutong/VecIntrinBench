@@ -1,0 +1,56 @@
+{
+  "casename": "ncnn_tanh",
+  "source_repo": "ncnn",
+  "tail": "scalar",
+  "neon_loc": 48,
+  "neon_intrinsic_count": 44,
+  "neon_intrinsic_list": [
+    "vabsq_f32",
+    "vbslq_u32",
+    "vcgeq_f32",
+    "vdivq_f32",
+    "vdupq_n_f32",
+    "vdupq_n_u32",
+    "vld1q_f32",
+    "vmlaq_f32",
+    "vmulq_f32",
+    "vreinterpretq_f32_u32",
+    "vreinterpretq_u32_f32",
+    "vst1q_f32"
+  ],
+  "neon_intrinsic_unique": [
+    "vmlaq_f32"
+  ],
+  "neon_flow": {
+    "cyclomatic_complexity": 4,
+    "loop_nesting_depth": 2,
+    "critical_path_length": 5,
+    "max_live_intrinsic_values": 5,
+    "parallel_groups": 19
+  },
+  "neon_lang_feature": {
+    "uses_macro_concat_intrinsic": false,
+    "uses_sub_function_calls": true,
+    "uses_templates": false
+  },
+  "rvv_loc": 19,
+  "rvv_intrinsic_count": 3,
+  "rvv_intrinsic_list": [
+    "__riscv_vle32_v_f32m8",
+    "__riscv_vse32_v_f32m8",
+    "__riscv_vsetvl_e32m8"
+  ],
+  "rvv_intrinsic_unique": [],
+  "rvv_flow": {
+    "cyclomatic_complexity": 3,
+    "loop_nesting_depth": 2,
+    "critical_path_length": 2,
+    "max_live_intrinsic_values": 1,
+    "parallel_groups": 1
+  },
+  "rvv_lang_feature": {
+    "uses_macro_concat_intrinsic": false,
+    "uses_sub_function_calls": false,
+    "uses_templates": false
+  }
+}

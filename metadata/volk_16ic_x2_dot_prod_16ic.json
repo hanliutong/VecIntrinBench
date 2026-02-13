@@ -1,0 +1,62 @@
+{
+  "casename": "volk_16ic_x2_dot_prod_16ic",
+  "source_repo": "volk",
+  "tail": "scalar",
+  "neon_loc": 70,
+  "neon_intrinsic_count": 14,
+  "neon_intrinsic_list": [
+    "vaddvq_s16",
+    "vdupq_n_s16",
+    "vld2q_s16",
+    "vmlaq_s16",
+    "vmlsq_s16",
+    "vqaddq_s16"
+  ],
+  "neon_intrinsic_unique": [],
+  "neon_flow": {
+    "cyclomatic_complexity": 3,
+    "loop_nesting_depth": 1,
+    "critical_path_length": 4,
+    "max_live_intrinsic_values": 5,
+    "parallel_groups": 2
+  },
+  "neon_lang_feature": {
+    "uses_macro_concat_intrinsic": false,
+    "uses_sub_function_calls": true,
+    "uses_templates": true
+  },
+  "rvv_loc": 42,
+  "rvv_intrinsic_count": 41,
+  "rvv_intrinsic_list": [
+    "__riscv_vadd",
+    "__riscv_vadd_tu",
+    "__riscv_vget_i16m1",
+    "__riscv_vget_i16m4",
+    "__riscv_vlseg2e16_v_i16m4x2",
+    "__riscv_vmacc",
+    "__riscv_vmul",
+    "__riscv_vmv_s_x_i16m1",
+    "__riscv_vmv_v_x_i16m4",
+    "__riscv_vmv_x",
+    "__riscv_vnmsac",
+    "__riscv_vredsum",
+    "__riscv_vsetvl_e16m4",
+    "__riscv_vsetvlmax_e16m1",
+    "__riscv_vsetvlmax_e16m4"
+  ],
+  "rvv_intrinsic_unique": [
+    "__riscv_vlseg2e16_v_i16m4x2"
+  ],
+  "rvv_flow": {
+    "cyclomatic_complexity": 2,
+    "loop_nesting_depth": 1,
+    "critical_path_length": 6,
+    "max_live_intrinsic_values": 7,
+    "parallel_groups": 10
+  },
+  "rvv_lang_feature": {
+    "uses_macro_concat_intrinsic": true,
+    "uses_sub_function_calls": false,
+    "uses_templates": true
+  }
+}

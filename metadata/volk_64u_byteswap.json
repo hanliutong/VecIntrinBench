@@ -1,0 +1,65 @@
+{
+  "casename": "volk_64u_byteswap",
+  "source_repo": "volk",
+  "tail": "scalar",
+  "neon_loc": 41,
+  "neon_intrinsic_count": 12,
+  "neon_intrinsic_list": [
+    "vld1q_u8",
+    "vrev64q_u8",
+    "vst1q_u8"
+  ],
+  "neon_intrinsic_unique": [],
+  "neon_flow": {
+    "cyclomatic_complexity": 3,
+    "loop_nesting_depth": 1,
+    "critical_path_length": 1,
+    "max_live_intrinsic_values": 1,
+    "parallel_groups": 4
+  },
+  "neon_lang_feature": {
+    "uses_macro_concat_intrinsic": false,
+    "uses_sub_function_calls": false,
+    "uses_templates": false
+  },
+  "rvv_loc": 30,
+  "rvv_intrinsic_count": 70,
+  "rvv_intrinsic_list": [
+    "__riscv_vadd",
+    "__riscv_vand",
+    "__riscv_vcreate_v_u8m1_u8m8",
+    "__riscv_vget_u8m1",
+    "__riscv_vid_v_u16m2",
+    "__riscv_vid_v_u8m1",
+    "__riscv_vle64_v_u64m8",
+    "__riscv_vreinterpret_u64m1",
+    "__riscv_vreinterpret_u64m8",
+    "__riscv_vreinterpret_u8m1",
+    "__riscv_vreinterpret_u8m8",
+    "__riscv_vrgather",
+    "__riscv_vrgatherei16",
+    "__riscv_vrsub",
+    "__riscv_vse64",
+    "__riscv_vsetvl_e64m8",
+    "__riscv_vsetvlmax_e8m1",
+    "__riscv_vsub"
+  ],
+  "rvv_intrinsic_unique": [
+    "__riscv_vid_v_u16m2",
+    "__riscv_vid_v_u8m1",
+    "__riscv_vrgatherei16",
+    "__riscv_vrsub"
+  ],
+  "rvv_flow": {
+    "cyclomatic_complexity": 4,
+    "loop_nesting_depth": 1,
+    "critical_path_length": 4,
+    "max_live_intrinsic_values": 4,
+    "parallel_groups": 28
+  },
+  "rvv_lang_feature": {
+    "uses_macro_concat_intrinsic": false,
+    "uses_sub_function_calls": false,
+    "uses_templates": false
+  }
+}

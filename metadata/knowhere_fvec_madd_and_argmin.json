@@ -1,0 +1,67 @@
+{
+  "casename": "knowhere_fvec_madd_and_argmin",
+  "source_repo": "knowhere",
+  "tail": "unroll",
+  "neon_loc": 146,
+  "neon_intrinsic_count": 109,
+  "neon_intrinsic_list": [
+    "vaddq_f32",
+    "vaddq_u32",
+    "vbslq_u32",
+    "vcltq_f32",
+    "vdupq_n_f32",
+    "vdupq_n_u32",
+    "vld1q_dup_u32",
+    "vld1q_f32",
+    "vld1q_f32_x2",
+    "vld1q_f32_x4",
+    "vld1q_lane_f32",
+    "vminq_f32",
+    "vmulq_n_f32",
+    "vsetq_lane_f32",
+    "vst1q_f32",
+    "vst1q_f32_x2",
+    "vst1q_f32_x4",
+    "vst1q_lane_f32",
+    "vst1q_u32"
+  ],
+  "neon_intrinsic_unique": [],
+  "neon_flow": {
+    "cyclomatic_complexity": 11,
+    "loop_nesting_depth": 1,
+    "critical_path_length": 14,
+    "max_live_intrinsic_values": 5,
+    "parallel_groups": 11
+  },
+  "neon_lang_feature": {
+    "uses_macro_concat_intrinsic": false,
+    "uses_sub_function_calls": false,
+    "uses_templates": false
+  },
+  "rvv_loc": 53,
+  "rvv_intrinsic_count": 18,
+  "rvv_intrinsic_list": [
+    "__riscv_vfmacc_vv_f32m2",
+    "__riscv_vfmv_f_s_f32m1_f32",
+    "__riscv_vfmv_s_f_f32m1",
+    "__riscv_vfmv_v_f_f32m2",
+    "__riscv_vfredmin_vs_f32m2_f32m1",
+    "__riscv_vle32_v_f32m2",
+    "__riscv_vse32_v_f32m2",
+    "__riscv_vsetvl_e32m2",
+    "__riscv_vsetvlmax_e32m2"
+  ],
+  "rvv_intrinsic_unique": [],
+  "rvv_flow": {
+    "cyclomatic_complexity": 9,
+    "loop_nesting_depth": 2,
+    "critical_path_length": 4,
+    "max_live_intrinsic_values": 4,
+    "parallel_groups": 2
+  },
+  "rvv_lang_feature": {
+    "uses_macro_concat_intrinsic": false,
+    "uses_sub_function_calls": false,
+    "uses_templates": false
+  }
+}

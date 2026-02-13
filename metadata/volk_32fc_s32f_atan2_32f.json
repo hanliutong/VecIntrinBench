@@ -1,0 +1,95 @@
+{
+  "casename": "volk_32fc_s32f_atan2_32f",
+  "source_repo": "volk",
+  "tail": "scalar",
+  "neon_loc": 257,
+  "neon_intrinsic_count": 157,
+  "neon_intrinsic_list": [
+    "vabsq_f32",
+    "vaddq_f32",
+    "vandq_u32",
+    "vbicq_u32",
+    "vbslq_f32",
+    "vceqq_f32",
+    "vcgtq_f32",
+    "vcltq_f32",
+    "vdupq_n_f32",
+    "vdupq_n_u32",
+    "vfmaq_f32",
+    "vld2q_f32",
+    "vmulq_f32",
+    "vmvnq_u32",
+    "volk_32fc_s32f_atan2_32f_polynomial",
+    "vorrq_u32",
+    "vrecpeq_f32",
+    "vrecpsq_f32",
+    "vreinterpretq_f32_u32",
+    "vreinterpretq_u32_f32",
+    "vst1q_f32",
+    "vsubq_f32"
+  ],
+  "neon_intrinsic_unique": [
+    "vbicq_u32",
+    "vrecpsq_f32"
+  ],
+  "neon_flow": {
+    "cyclomatic_complexity": 16,
+    "loop_nesting_depth": 1,
+    "critical_path_length": 9,
+    "max_live_intrinsic_values": 18,
+    "parallel_groups": 2
+  },
+  "neon_lang_feature": {
+    "uses_macro_concat_intrinsic": false,
+    "uses_sub_function_calls": true,
+    "uses_templates": true
+  },
+  "rvv_loc": 101,
+  "rvv_intrinsic_count": 65,
+  "rvv_intrinsic_list": [
+    "__riscv_vfabs",
+    "__riscv_vfadd_mu",
+    "__riscv_vfdiv",
+    "__riscv_vfmadd",
+    "__riscv_vfmul",
+    "__riscv_vfmv_v_f_f32m2",
+    "__riscv_vfsgnj",
+    "__riscv_vfsgnjx",
+    "__riscv_vfsub",
+    "__riscv_vget_f32m2",
+    "__riscv_vlseg2e32_v_f32m2x2",
+    "__riscv_vmand",
+    "__riscv_vmandn",
+    "__riscv_vmerge",
+    "__riscv_vmfeq",
+    "__riscv_vmfgt",
+    "__riscv_vmfne",
+    "__riscv_vmor",
+    "__riscv_vmslt",
+    "__riscv_vreinterpret_i32m2",
+    "__riscv_vse32",
+    "__riscv_vsetvl_e32m2",
+    "__riscv_vsetvlmax_e32m2"
+  ],
+  "rvv_intrinsic_unique": [
+    "__riscv_vfsgnj",
+    "__riscv_vfsgnjx",
+    "__riscv_vlseg2e32_v_f32m2x2",
+    "__riscv_vmand",
+    "__riscv_vmandn",
+    "__riscv_vmfne",
+    "__riscv_vmor"
+  ],
+  "rvv_flow": {
+    "cyclomatic_complexity": 2,
+    "loop_nesting_depth": 1,
+    "critical_path_length": 19,
+    "max_live_intrinsic_values": 22,
+    "parallel_groups": 8
+  },
+  "rvv_lang_feature": {
+    "uses_macro_concat_intrinsic": true,
+    "uses_sub_function_calls": false,
+    "uses_templates": true
+  }
+}

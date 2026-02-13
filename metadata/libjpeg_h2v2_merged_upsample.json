@@ -1,0 +1,93 @@
+{
+  "casename": "libjpeg_h2v2_merged_upsample",
+  "source_repo": "libjpeg",
+  "tail": "unroll",
+  "neon_loc": 256,
+  "neon_intrinsic_count": 206,
+  "neon_intrinsic_list": [
+    "vaddw_u8",
+    "vcombine_s16",
+    "vcombine_u8",
+    "vdupq_n_s16",
+    "vget_high_s16",
+    "vget_low_s16",
+    "vld1_s16",
+    "vld1_u8",
+    "vld2_u8",
+    "vmlsl_lane_s16",
+    "vmull_lane_s16",
+    "vmull_s16",
+    "vqmovun_s16",
+    "vqrdmulhq_lane_s16",
+    "vreinterpretq_s16_u16",
+    "vreinterpretq_u16_s16",
+    "vrshrn_n_s32",
+    "vshlq_n_s16",
+    "vst3_lane_u8",
+    "vst3_u8",
+    "vst3q_u8",
+    "vzip_u8"
+  ],
+  "neon_intrinsic_unique": [
+    "vmlsl_lane_s16",
+    "vqrdmulhq_lane_s16"
+  ],
+  "neon_flow": {
+    "cyclomatic_complexity": 18,
+    "loop_nesting_depth": 1,
+    "critical_path_length": 4,
+    "max_live_intrinsic_values": 14,
+    "parallel_groups": 79
+  },
+  "neon_lang_feature": {
+    "uses_macro_concat_intrinsic": false,
+    "uses_sub_function_calls": false,
+    "uses_templates": false
+  },
+  "rvv_loc": 178,
+  "rvv_intrinsic_count": 67,
+  "rvv_intrinsic_list": [
+    "__riscv_vadd_vv_i16m2",
+    "__riscv_vadd_vx_i16m2",
+    "__riscv_vget_v_u8m1x2_u8m1",
+    "__riscv_vle8_v_u8m1",
+    "__riscv_vlseg2e8_v_u8m1x2",
+    "__riscv_vmax_vx_i16m2",
+    "__riscv_vmin_vx_i16m2",
+    "__riscv_vmulh_vx_i16m2",
+    "__riscv_vnclip_wx_i16m2",
+    "__riscv_vor_vv_u16m2",
+    "__riscv_vreinterpret_v_i16m2_u16m2",
+    "__riscv_vreinterpret_v_u16m2_i16m2",
+    "__riscv_vreinterpret_v_u16m2_u8m2",
+    "__riscv_vset_v_u8m2_u8m2x3",
+    "__riscv_vsetvl_e16m2",
+    "__riscv_vsll_vx_i16m2",
+    "__riscv_vsll_vx_u16m2",
+    "__riscv_vsra_vx_i16m2",
+    "__riscv_vsseg3e8_v_u8m2x3",
+    "__riscv_vsub_vv_i16m2",
+    "__riscv_vsub_vx_i16m2",
+    "__riscv_vwmacc_vx_i32m4",
+    "__riscv_vwmul_vx_i32m4",
+    "__riscv_vzext_vf2_u16m2"
+  ],
+  "rvv_intrinsic_unique": [
+    "__riscv_vlseg2e8_v_u8m1x2",
+    "__riscv_vmulh_vx_i16m2",
+    "__riscv_vsseg3e8_v_u8m2x3",
+    "__riscv_vzext_vf2_u16m2"
+  ],
+  "rvv_flow": {
+    "cyclomatic_complexity": 3,
+    "loop_nesting_depth": 1,
+    "critical_path_length": 17,
+    "max_live_intrinsic_values": 8,
+    "parallel_groups": 11
+  },
+  "rvv_lang_feature": {
+    "uses_macro_concat_intrinsic": false,
+    "uses_sub_function_calls": true,
+    "uses_templates": false
+  }
+}

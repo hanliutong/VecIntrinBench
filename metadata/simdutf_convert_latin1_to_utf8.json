@@ -1,0 +1,73 @@
+{
+  "casename": "simdutf_convert_latin1_to_utf8",
+  "source_repo": "simdutf",
+  "tail": "scalar",
+  "neon_loc": 57,
+  "neon_intrinsic_count": 22,
+  "neon_intrinsic_list": [
+    "vaddvq_u16",
+    "vandq_u16",
+    "vbslq_u16",
+    "vcleq_u16",
+    "vget_low_u8",
+    "vld1q_u8",
+    "vmaxvq_u8",
+    "vmovl_u8",
+    "vmovq_n_u16",
+    "vorrq_u16",
+    "vqtbl1q_u8",
+    "vreinterpretq_u8_u16",
+    "vshlq_n_u16",
+    "vst1q_u8"
+  ],
+  "neon_intrinsic_unique": [
+    "vmovl_u8"
+  ],
+  "neon_flow": {
+    "cyclomatic_complexity": 5,
+    "loop_nesting_depth": 1,
+    "critical_path_length": 6,
+    "max_live_intrinsic_values": 5,
+    "parallel_groups": 5
+  },
+  "neon_lang_feature": {
+    "uses_macro_concat_intrinsic": false,
+    "uses_sub_function_calls": false,
+    "uses_templates": false
+  },
+  "rvv_loc": 32,
+  "rvv_intrinsic_count": 16,
+  "rvv_intrinsic_list": [
+    "__riscv_vand_vx_u8m2_mu",
+    "__riscv_vcompress_vm_u8m4",
+    "__riscv_vcpop_m_b4",
+    "__riscv_vle8_v_u8m2",
+    "__riscv_vmsgtu_vx_u8m4_b2",
+    "__riscv_vmslt_vx_i8m2_b4",
+    "__riscv_vor_vx_u8m2",
+    "__riscv_vreinterpret_v_u16m4_u8m4",
+    "__riscv_vreinterpret_v_u8m2_i8m2",
+    "__riscv_vse8_v_u8m2",
+    "__riscv_vse8_v_u8m4",
+    "__riscv_vsetvl_e8m2",
+    "__riscv_vsrl_vx_u8m2",
+    "__riscv_vsub_vx_u8m4",
+    "__riscv_vwaddu_vv_u16m4",
+    "__riscv_vwmaccu_vx_u16m4"
+  ],
+  "rvv_intrinsic_unique": [
+    "__riscv_vcompress_vm_u8m4"
+  ],
+  "rvv_flow": {
+    "cyclomatic_complexity": 3,
+    "loop_nesting_depth": 1,
+    "critical_path_length": 7,
+    "max_live_intrinsic_values": 4,
+    "parallel_groups": 6
+  },
+  "rvv_lang_feature": {
+    "uses_macro_concat_intrinsic": false,
+    "uses_sub_function_calls": false,
+    "uses_templates": false
+  }
+}

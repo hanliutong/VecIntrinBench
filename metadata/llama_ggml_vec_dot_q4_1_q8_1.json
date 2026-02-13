@@ -1,0 +1,69 @@
+{
+  "casename": "llama_ggml_vec_dot_q4_1_q8_1",
+  "source_repo": "llama",
+  "tail": "scalar",
+  "neon_loc": 83,
+  "neon_intrinsic_count": 35,
+  "neon_intrinsic_list": [
+    "vaddq_s32",
+    "vaddvq_f32",
+    "vandq_u8",
+    "vcvtq_f32_s32",
+    "vdupq_n_f32",
+    "vdupq_n_s32",
+    "vdupq_n_u8",
+    "vget_high_s8",
+    "vget_low_s8",
+    "vld1q_s8",
+    "vld1q_u8",
+    "vmlaq_n_f32",
+    "vmull_s8",
+    "vpaddlq_s16",
+    "vreinterpretq_s8_u8",
+    "vshrq_n_u8"
+  ],
+  "neon_intrinsic_unique": [
+    "vaddvq_f32",
+    "vmlaq_n_f32",
+    "vpaddlq_s16"
+  ],
+  "neon_flow": {
+    "cyclomatic_complexity": 6,
+    "loop_nesting_depth": 2,
+    "critical_path_length": 3,
+    "max_live_intrinsic_values": 4,
+    "parallel_groups": 5
+  },
+  "neon_lang_feature": {
+    "uses_macro_concat_intrinsic": false,
+    "uses_sub_function_calls": true,
+    "uses_templates": false
+  },
+  "rvv_loc": 52,
+  "rvv_intrinsic_count": 12,
+  "rvv_intrinsic_list": [
+    "__riscv_vand_vx_u8m1",
+    "__riscv_vle8_v_i8m1",
+    "__riscv_vle8_v_u8m1",
+    "__riscv_vmv_v_x_i32m1",
+    "__riscv_vmv_x_s_i32m1_i32",
+    "__riscv_vreinterpret_v_u8m1_i8m1",
+    "__riscv_vsrl_vx_u8m1",
+    "__riscv_vwmacc_vv_i16m2",
+    "__riscv_vwmul_vv_i16m2",
+    "__riscv_vwredsum_vs_i16m2_i32m1"
+  ],
+  "rvv_intrinsic_unique": [],
+  "rvv_flow": {
+    "cyclomatic_complexity": 4,
+    "loop_nesting_depth": 1,
+    "critical_path_length": 7,
+    "max_live_intrinsic_values": 5,
+    "parallel_groups": 1
+  },
+  "rvv_lang_feature": {
+    "uses_macro_concat_intrinsic": false,
+    "uses_sub_function_calls": true,
+    "uses_templates": false
+  }
+}

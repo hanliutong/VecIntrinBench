@@ -1,0 +1,46 @@
+{
+  "casename": "volk_16i_x2_add_saturated_16i",
+  "source_repo": "volk",
+  "tail": "scalar",
+  "neon_loc": 26,
+  "neon_intrinsic_count": 8,
+  "neon_intrinsic_list": [
+    "vld1q_s16",
+    "vqaddq_s16",
+    "vst1q_s16"
+  ],
+  "neon_intrinsic_unique": [],
+  "neon_flow": {
+    "cyclomatic_complexity": 5,
+    "loop_nesting_depth": 1,
+    "critical_path_length": 1,
+    "max_live_intrinsic_values": 1,
+    "parallel_groups": 2
+  },
+  "neon_lang_feature": {
+    "uses_macro_concat_intrinsic": false,
+    "uses_sub_function_calls": false,
+    "uses_templates": false
+  },
+  "rvv_loc": 10,
+  "rvv_intrinsic_count": 5,
+  "rvv_intrinsic_list": [
+    "__riscv_vle16_v_i16m8",
+    "__riscv_vsadd",
+    "__riscv_vse16",
+    "__riscv_vsetvl_e16m8"
+  ],
+  "rvv_intrinsic_unique": [],
+  "rvv_flow": {
+    "cyclomatic_complexity": 2,
+    "loop_nesting_depth": 1,
+    "critical_path_length": 3,
+    "max_live_intrinsic_values": 2,
+    "parallel_groups": 2
+  },
+  "rvv_lang_feature": {
+    "uses_macro_concat_intrinsic": false,
+    "uses_sub_function_calls": false,
+    "uses_templates": false
+  }
+}

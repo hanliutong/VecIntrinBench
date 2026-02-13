@@ -1,0 +1,53 @@
+{
+  "casename": "opencv_morph",
+  "source_repo": "opencv",
+  "tail": "scalar",
+  "neon_loc": 208,
+  "neon_intrinsic_count": 8,
+  "neon_intrinsic_list": [
+    "vdupq_n_u8",
+    "vld1q_u8",
+    "vmax_u8",
+    "vmaxq_u8",
+    "vmin_u8",
+    "vminq_u8",
+    "vst1q_u8"
+  ],
+  "neon_intrinsic_unique": [],
+  "neon_flow": {
+    "cyclomatic_complexity": 31,
+    "loop_nesting_depth": 3,
+    "critical_path_length": 1,
+    "max_live_intrinsic_values": 1,
+    "parallel_groups": 1
+  },
+  "neon_lang_feature": {
+    "uses_macro_concat_intrinsic": false,
+    "uses_sub_function_calls": true,
+    "uses_templates": true
+  },
+  "rvv_loc": 215,
+  "rvv_intrinsic_count": 8,
+  "rvv_intrinsic_list": [
+    "__riscv_vle8_v_u8m4",
+    "__riscv_vmaxu",
+    "__riscv_vminu",
+    "__riscv_vsetvl_e8m4",
+    "__riscv_vslide1down"
+  ],
+  "rvv_intrinsic_unique": [
+    "__riscv_vslide1down"
+  ],
+  "rvv_flow": {
+    "cyclomatic_complexity": 27,
+    "loop_nesting_depth": 3,
+    "critical_path_length": 1,
+    "max_live_intrinsic_values": 0,
+    "parallel_groups": 1
+  },
+  "rvv_lang_feature": {
+    "uses_macro_concat_intrinsic": false,
+    "uses_sub_function_calls": true,
+    "uses_templates": true
+  }
+}

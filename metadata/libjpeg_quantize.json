@@ -1,0 +1,69 @@
+{
+  "casename": "libjpeg_quantize",
+  "source_repo": "libjpeg",
+  "tail": "none",
+  "neon_loc": 89,
+  "neon_intrinsic_count": 104,
+  "neon_intrinsic_list": [
+    "vabsq_s16",
+    "vaddq_u16",
+    "vcombine_s16",
+    "veorq_s16",
+    "vget_high_u16",
+    "vget_low_u16",
+    "vld1q_s16",
+    "vld1q_u16",
+    "vmull_u16",
+    "vnegq_s16",
+    "vreinterpretq_s16_u16",
+    "vreinterpretq_s32_u32",
+    "vreinterpretq_u16_s16",
+    "vshlq_u16",
+    "vshrn_n_s32",
+    "vshrq_n_s16",
+    "vst1q_s16",
+    "vsubq_s16"
+  ],
+  "neon_intrinsic_unique": [],
+  "neon_flow": {
+    "cyclomatic_complexity": 2,
+    "loop_nesting_depth": 1,
+    "critical_path_length": 4,
+    "max_live_intrinsic_values": 5,
+    "parallel_groups": 36
+  },
+  "neon_lang_feature": {
+    "uses_macro_concat_intrinsic": false,
+    "uses_sub_function_calls": false,
+    "uses_templates": false
+  },
+  "rvv_loc": 46,
+  "rvv_intrinsic_count": 16,
+  "rvv_intrinsic_list": [
+    "__riscv_vadd_vv_u16m4",
+    "__riscv_vadd_vx_i16m4",
+    "__riscv_vle16_v_i16m4",
+    "__riscv_vle16_v_u16m4",
+    "__riscv_vmslt_vx_i16m4_b4",
+    "__riscv_vneg_v_i16m4_mu",
+    "__riscv_vnsrl_wv_u16m4",
+    "__riscv_vreinterpret_v_i16m4_u16m4",
+    "__riscv_vreinterpret_v_u16m4_i16m4",
+    "__riscv_vse16_v_i16m4",
+    "__riscv_vsetvl_e16m4",
+    "__riscv_vwmulu_vv_u32m8"
+  ],
+  "rvv_intrinsic_unique": [],
+  "rvv_flow": {
+    "cyclomatic_complexity": 2,
+    "loop_nesting_depth": 1,
+    "critical_path_length": 10,
+    "max_live_intrinsic_values": 6,
+    "parallel_groups": 1
+  },
+  "rvv_lang_feature": {
+    "uses_macro_concat_intrinsic": false,
+    "uses_sub_function_calls": false,
+    "uses_templates": false
+  }
+}

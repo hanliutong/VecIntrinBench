@@ -1,0 +1,37 @@
+{
+  "casename": "测试用例名称",
+  "source_repo": "来源仓库名",
+  "tail": "scalar|unroll|none|rollback",
+  "neon_loc": <数值或null>,
+  "neon_intrinsic_count": <数值或null>,
+  "neon_intrinsic_list": ["intrinsic1", "intrinsic2", ...],
+  "neon_intrinsic_unique": ["unique_intrinsic1", ...],
+  "neon_flow": {
+    "cyclomatic_complexity": <数值>,
+    "loop_nesting_depth": <数值>,
+    "critical_path_length": <数值>,
+    "max_live_intrinsic_values": <数值>,
+    "parallel_groups": <数值>
+  },
+  "neon_lang_feature": {
+    "uses_macro_concat_intrinsic": <bool>,
+    "uses_sub_function_calls": <bool>,
+    "uses_templates": <bool>
+  },
+  "rvv_loc": <数值或null>,
+  "rvv_intrinsic_count": <数值或null>,
+  "rvv_intrinsic_list": ["intrinsic1", "intrinsic2", ...],
+  "rvv_intrinsic_unique": ["unique_intrinsic1", ...],
+  "rvv_flow": {
+    "cyclomatic_complexity": <数值>,
+    "loop_nesting_depth": <数值>,
+    "critical_path_length": <数值>,
+    "max_live_intrinsic_values": <数值>,
+    "parallel_groups": <数值>
+  },
+  "rvv_lang_feature": {
+    "uses_macro_concat_intrinsic": <bool>,
+    "uses_sub_function_calls": <bool>,
+    "uses_templates": <bool>
+  }
+}

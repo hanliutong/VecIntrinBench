@@ -1,0 +1,64 @@
+{
+  "casename": "ncnn_instancenorm",
+  "source_repo": "ncnn",
+  "tail": "unroll",
+  "neon_loc": 75,
+  "neon_intrinsic_count": 15,
+  "neon_intrinsic_list": [
+    "vaddq_f32",
+    "vaddvq_f32",
+    "vdupq_n_f32",
+    "vld1q_f32",
+    "vmlaq_f32",
+    "vst1q_f32",
+    "vsubq_f32"
+  ],
+  "neon_intrinsic_unique": [
+    "vaddvq_f32",
+    "vmlaq_f32"
+  ],
+  "neon_flow": {
+    "cyclomatic_complexity": 9,
+    "loop_nesting_depth": 2,
+    "critical_path_length": 4,
+    "max_live_intrinsic_values": 3,
+    "parallel_groups": 3
+  },
+  "neon_lang_feature": {
+    "uses_macro_concat_intrinsic": false,
+    "uses_sub_function_calls": false,
+    "uses_templates": false
+  },
+  "rvv_loc": 71,
+  "rvv_intrinsic_count": 19,
+  "rvv_intrinsic_list": [
+    "__riscv_vfadd_vf_f32m8",
+    "__riscv_vfmul_vf_f32m8",
+    "__riscv_vfmul_vv_f32m8",
+    "__riscv_vfmv_f_s_f32m1_f32",
+    "__riscv_vfmv_s_f_f32m1",
+    "__riscv_vfredosum_vs_f32m8_f32m1",
+    "__riscv_vfredusum_vs_f32m8_f32m1",
+    "__riscv_vfsub_vf_f32m8",
+    "__riscv_vle32_v_f32m8",
+    "__riscv_vse32_v_f32m8",
+    "__riscv_vsetvl_e32m8",
+    "__riscv_vsetvlmax_e32m1"
+  ],
+  "rvv_intrinsic_unique": [
+    "__riscv_vfredosum_vs_f32m8_f32m1",
+    "__riscv_vfredusum_vs_f32m8_f32m1"
+  ],
+  "rvv_flow": {
+    "cyclomatic_complexity": 6,
+    "loop_nesting_depth": 2,
+    "critical_path_length": 4,
+    "max_live_intrinsic_values": 4,
+    "parallel_groups": 4
+  },
+  "rvv_lang_feature": {
+    "uses_macro_concat_intrinsic": false,
+    "uses_sub_function_calls": false,
+    "uses_templates": false
+  }
+}

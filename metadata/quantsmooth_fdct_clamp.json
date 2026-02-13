@@ -1,0 +1,95 @@
+{
+  "casename": "quantsmooth_fdct_clamp",
+  "source_repo": "quantsmooth",
+  "tail": "none",
+  "neon_loc": 28,
+  "neon_intrinsic_count": 46,
+  "neon_intrinsic_list": [
+    "vaddq_f32",
+    "vaddq_s16",
+    "vbslq_f32",
+    "vcgeq_s16",
+    "vcleq_s16",
+    "vcltq_f32",
+    "vcombine_s16",
+    "vcvtq_s32_f32",
+    "vdupq_n_f32",
+    "vdupq_n_s16",
+    "vget_low_s16",
+    "vhaddq_s16",
+    "vld1q_f32",
+    "vld1q_s16",
+    "vmaxq_s16",
+    "vminq_s16",
+    "vmovn_s32",
+    "vmull_high_s16",
+    "vmull_s16",
+    "vmulq_s16",
+    "vnegq_f32",
+    "vnegq_s16",
+    "vqrdmulhq_s16",
+    "vreinterpretq_s16_u16",
+    "vshrn_high_n_s32",
+    "vshrn_n_s32",
+    "vst1q_s16",
+    "vsubq_s16"
+  ],
+  "neon_intrinsic_unique": [
+    "vhaddq_s16",
+    "vqrdmulhq_s16"
+  ],
+  "neon_flow": {
+    "cyclomatic_complexity": 2,
+    "loop_nesting_depth": 1,
+    "critical_path_length": 5,
+    "max_live_intrinsic_values": 5,
+    "parallel_groups": 19
+  },
+  "neon_lang_feature": {
+    "uses_macro_concat_intrinsic": false,
+    "uses_sub_function_calls": false,
+    "uses_templates": false
+  },
+  "rvv_loc": 30,
+  "rvv_intrinsic_count": 24,
+  "rvv_intrinsic_list": [
+    "__riscv_vadc_vxm_i16m1",
+    "__riscv_vadd_vv_i16m1",
+    "__riscv_vfncvt_rtz_x_f_w_i16m1",
+    "__riscv_vfncvt_x_f_w_i16m1",
+    "__riscv_vle16_v_i16m1",
+    "__riscv_vle32_v_f32m2",
+    "__riscv_vmax_vv_i16m1",
+    "__riscv_vmin_vv_i16m1",
+    "__riscv_vmsle_vx_i16m1_b16",
+    "__riscv_vmslt_vx_i16m1_b16",
+    "__riscv_vmul_vv_i16m1",
+    "__riscv_vmulh_vv_i16m1",
+    "__riscv_vneg_v_i16m1",
+    "__riscv_vsbc_vxm_i16m1",
+    "__riscv_vse16_v_i16m1",
+    "__riscv_vsetvl_e16m1",
+    "__riscv_vsmul_vv_i16m1",
+    "__riscv_vsra_vx_i16m1",
+    "__riscv_vsub_vv_i16m1"
+  ],
+  "rvv_intrinsic_unique": [
+    "__riscv_vadc_vxm_i16m1",
+    "__riscv_vfncvt_rtz_x_f_w_i16m1",
+    "__riscv_vmulh_vv_i16m1",
+    "__riscv_vsbc_vxm_i16m1",
+    "__riscv_vsmul_vv_i16m1"
+  ],
+  "rvv_flow": {
+    "cyclomatic_complexity": 2,
+    "loop_nesting_depth": 1,
+    "critical_path_length": 8,
+    "max_live_intrinsic_values": 5,
+    "parallel_groups": 7
+  },
+  "rvv_lang_feature": {
+    "uses_macro_concat_intrinsic": false,
+    "uses_sub_function_calls": false,
+    "uses_templates": false
+  }
+}

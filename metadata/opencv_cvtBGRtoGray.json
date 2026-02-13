@@ -1,0 +1,78 @@
+{
+  "casename": "opencv_cvtBGRtoGray",
+  "source_repo": "opencv",
+  "tail": "unroll",
+  "neon_loc": 121,
+  "neon_intrinsic_count": 59,
+  "neon_intrinsic_list": [
+    "vcombine_u16",
+    "vcombine_u8",
+    "vdup_n_u16",
+    "vget_high_u16",
+    "vget_high_u8",
+    "vget_low_u16",
+    "vget_low_u8",
+    "vld3_u8",
+    "vld3q_u8",
+    "vld4_u8",
+    "vld4q_u8",
+    "vmlal_u16",
+    "vmovl_u8",
+    "vmull_u16",
+    "vqmovn_u16",
+    "vrshrn_n_u32",
+    "vst1_u8",
+    "vst1q_u8"
+  ],
+  "neon_intrinsic_unique": [
+    "vmovl_u8"
+  ],
+  "neon_flow": {
+    "cyclomatic_complexity": 15,
+    "loop_nesting_depth": 2,
+    "critical_path_length": 2,
+    "max_live_intrinsic_values": 3,
+    "parallel_groups": 10
+  },
+  "neon_lang_feature": {
+    "uses_macro_concat_intrinsic": false,
+    "uses_sub_function_calls": true,
+    "uses_templates": true
+  },
+  "rvv_loc": 74,
+  "rvv_intrinsic_count": 36,
+  "rvv_intrinsic_list": [
+    "__riscv_vadd_vx_u32m8",
+    "__riscv_vget_v_u8m2x3_u8m2",
+    "__riscv_vget_v_u8m2x4_u8m2",
+    "__riscv_vlseg3e8_v_u8m2x3",
+    "__riscv_vlseg4e8_v_u8m2x4",
+    "__riscv_vmadd_vx_u32m8",
+    "__riscv_vmul_vx_u32m8",
+    "__riscv_vnclipu_wx_u8m2",
+    "__riscv_vnsrl_wx_u16m4",
+    "__riscv_vse8_v_u8m2",
+    "__riscv_vsetvl_e8m2",
+    "__riscv_vwcvtu_x_x_v_u16m4",
+    "__riscv_vwcvtu_x_x_v_u32m8"
+  ],
+  "rvv_intrinsic_unique": [
+    "__riscv_vlseg3e8_v_u8m2x3",
+    "__riscv_vlseg4e8_v_u8m2x4",
+    "__riscv_vmadd_vx_u32m8",
+    "__riscv_vwcvtu_x_x_v_u16m4",
+    "__riscv_vwcvtu_x_x_v_u32m8"
+  ],
+  "rvv_flow": {
+    "cyclomatic_complexity": 9,
+    "loop_nesting_depth": 2,
+    "critical_path_length": 11,
+    "max_live_intrinsic_values": 4,
+    "parallel_groups": 2
+  },
+  "rvv_lang_feature": {
+    "uses_macro_concat_intrinsic": false,
+    "uses_sub_function_calls": false,
+    "uses_templates": true
+  }
+}

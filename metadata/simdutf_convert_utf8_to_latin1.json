@@ -1,0 +1,83 @@
+{
+  "casename": "simdutf_convert_utf8_to_latin1",
+  "source_repo": "simdutf",
+  "tail": "scalar",
+  "neon_loc": 114,
+  "neon_intrinsic_count": 24,
+  "neon_intrinsic_list": [
+    "vaddv_u8",
+    "vandq_u16",
+    "vandq_u8",
+    "vcgeq_s8",
+    "vget_high_u8",
+    "vget_low_u8",
+    "vld1q_u8",
+    "vmaxvq_u8",
+    "vmovn_u16",
+    "vmovq_n_s8",
+    "vmovq_n_u16",
+    "vqtbl1q_u8",
+    "vreinterpretq_s8_u8",
+    "vreinterpretq_u16_u8",
+    "vsraq_n_u16",
+    "vst1_u8",
+    "vst1q_u8"
+  ],
+  "neon_intrinsic_unique": [
+    "vsraq_n_u16"
+  ],
+  "neon_flow": {
+    "cyclomatic_complexity": 12,
+    "loop_nesting_depth": 2,
+    "critical_path_length": 4,
+    "max_live_intrinsic_values": 2,
+    "parallel_groups": 5
+  },
+  "neon_lang_feature": {
+    "uses_macro_concat_intrinsic": false,
+    "uses_sub_function_calls": true,
+    "uses_templates": false
+  },
+  "rvv_loc": 45,
+  "rvv_intrinsic_count": 20,
+  "rvv_intrinsic_list": [
+    "__riscv_vcompress_vm_u8m2",
+    "__riscv_vcpop_m_b4",
+    "__riscv_vfirst_m_b4",
+    "__riscv_vle8_v_u8m2",
+    "__riscv_vmand_mm_b4",
+    "__riscv_vmor_mm_b4",
+    "__riscv_vmseq_vx_u8m2_b4",
+    "__riscv_vmsgtu_vx_u8m2_b4",
+    "__riscv_vmslt_vx_i8m2_b4",
+    "__riscv_vmsltu_vx_u8m2_b4",
+    "__riscv_vmxor_mm_b4",
+    "__riscv_vor_vx_u8m2_mu",
+    "__riscv_vreinterpret_v_u8m2_i8m2",
+    "__riscv_vse8_v_u8m2",
+    "__riscv_vsetvl_e8m2",
+    "__riscv_vslide1up_vx_u8m2",
+    "__riscv_vxor_vx_u8m2"
+  ],
+  "rvv_intrinsic_unique": [
+    "__riscv_vcompress_vm_u8m2",
+    "__riscv_vfirst_m_b4",
+    "__riscv_vmand_mm_b4",
+    "__riscv_vmor_mm_b4",
+    "__riscv_vmsltu_vx_u8m2_b4",
+    "__riscv_vmxor_mm_b4",
+    "__riscv_vslide1up_vx_u8m2"
+  ],
+  "rvv_flow": {
+    "cyclomatic_complexity": 6,
+    "loop_nesting_depth": 1,
+    "critical_path_length": 5,
+    "max_live_intrinsic_values": 7,
+    "parallel_groups": 7
+  },
+  "rvv_lang_feature": {
+    "uses_macro_concat_intrinsic": false,
+    "uses_sub_function_calls": false,
+    "uses_templates": false
+  }
+}
