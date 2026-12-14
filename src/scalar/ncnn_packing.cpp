@@ -54,9 +54,12 @@ void packing(float* data, float* out_data, int w, int h, int channels, int d, in
                     for (int k = 0; k < out_elempack; k++)
                     {
                         int srcq = (q * out_elempack + k) / elempack;
+                        if (srcq >= channels)
+                            break;
+
                         int srck = (q * out_elempack + k) % elempack;
 
-                        const float* m = data + srcq * w * h;
+                        const float* m = data + srcq * w * h * elempack;
                         const unsigned char* ptr = (const unsigned char*)m + (size_t)i * w * elemsize;
                         const unsigned char* elem_ptr = ptr + j * elemsize;
 
@@ -91,9 +94,12 @@ void packing(float* data, float* out_data, int w, int h, int channels, int d, in
                         for (int k = 0; k < out_elempack; k++)
                         {
                             int srcq = (q * out_elempack + k) / elempack;
+                            if (srcq >= channels)
+                                break;
+
                             int srck = (q * out_elempack + k) % elempack;
 
-                            const float* m = data + srcq * w * h * d;
+                            const float* m = data + srcq * w * h * d * elempack;
                             const unsigned char* ptr = (const unsigned char*)m + (size_t)(z * h + i) * w * elemsize;
                             const unsigned char* elem_ptr = ptr + j * elemsize;
 

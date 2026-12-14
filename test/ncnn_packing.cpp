@@ -61,9 +61,12 @@ void testpacking(float* data, float* out_data, int w, int h, int channels, int d
                     for (int k = 0; k < out_elempack; k++)
                     {
                         int srcq = (q * out_elempack + k) / elempack;
+                        if (srcq >= channels)
+                            break;
+
                         int srck = (q * out_elempack + k) % elempack;
 
-                        const float* m = data + srcq * w * h;
+                        const float* m = data + srcq * w * h * elempack;
                         const unsigned char* ptr = (const unsigned char*)m + (size_t)i * w * elemsize;
                         const unsigned char* elem_ptr = ptr + j * elemsize;
 
@@ -98,9 +101,12 @@ void testpacking(float* data, float* out_data, int w, int h, int channels, int d
                         for (int k = 0; k < out_elempack; k++)
                         {
                             int srcq = (q * out_elempack + k) / elempack;
+                            if (srcq >= channels)
+                                break;
+
                             int srck = (q * out_elempack + k) % elempack;
 
-                            const float* m = data + srcq * w * h * d;
+                            const float* m = data + srcq * w * h * d * elempack;
                             const unsigned char* ptr = (const unsigned char*)m + (size_t)(z * h + i) * w * elemsize;
                             const unsigned char* elem_ptr = ptr + j * elemsize;
 
@@ -173,9 +179,11 @@ TEST(PackingTest, Dims2)
 TEST(PackingTest, Dims3)
 {
     TestPacking(8, 8, 4, 1, 1, 4);
+    TestPacking(8, 8, 2, 1, 4, 1);
 }
 
 TEST(PackingTest, Dims4)
 {
     TestPacking(5, 6, 8, 11, 1, 4);
+    TestPacking(5, 6, 2, 11, 4, 1);
 }
